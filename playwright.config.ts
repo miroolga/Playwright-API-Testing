@@ -1,4 +1,4 @@
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig} from '@playwright/test';
 
 /**
  * Read environment variables from file.
@@ -16,7 +16,7 @@ export default defineConfig({
   fullyParallel: false,
   retries: 0,
   workers: 1,
-  reporter: [['html'], ['list']],
+  reporter: [['html', { open: 'never' }], ['list']],
   use: {},
 
   projects: [

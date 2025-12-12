@@ -1,7 +1,7 @@
 import { test as base } from '@playwright/test';
 import { RequestHandler } from '../utils/request-handler';
 import { APILogger } from './logger';
-import { setCustomExpectLogger } from './custom-exptect';
+import { setCustomExpectLogger } from './custom-expect';
 import { config } from '../api-test.config';
 import { createToken } from '../helpers/createToken';
 

@@ -4,3 +4,11 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 package-lock.json
+.env
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
